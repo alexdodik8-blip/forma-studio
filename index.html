@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FORMA — независимая студия визуальных идей и цифрового дизайна.">
+  <title>FORMA — студия визуальных идей</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="header" data-js="menu">
+    <a class="logo" href="#top" aria-label="FORMA — на главную">FORMA<span>®</span></a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#work">Проекты</a><a href="#about">Студия</a><a href="#faq">Вопросы</a>
+      <a class="nav-contact" href="#contact">Связаться <span>↗</span></a>
+    </nav>
+    <button class="menu-button" type="button" aria-label="Открыть меню" aria-expanded="false">Меню</button>
+  </header>
+
+  <main id="top">
+    <section class="hero page-wrap" aria-labelledby="hero-title">
+      <div class="hero-topline"><span>Независимая дизайн-студия</span><span>Москва · Работаем везде</span></div>
+      <div class="hero-main">
+        <div class="hero-copy">
+          <h1 id="hero-title">Дизайн,<br>который<br><em>двигает</em><br>вперёд<span class="orange">.</span></h1>
+          <p class="hero-description">Создаём визуальные системы, цифровые продукты и впечатления, которые остаются с людьми.</p>
+        </div>
+        <div class="hero-art">
+          <img src="images/desktop-1.png" alt="Визуальная композиция с яркой типографикой и фотографией">
+          <span>FIG. 01 / FORM STUDY</span>
+        </div>
+      </div>
+      <div class="hero-marquee">СТРАТЕГИЯ · АЙДЕНТИКА · DIGITAL · АРТ-ДИРЕКШН ·</div>
+    </section>
+
+    <section class="work section page-wrap" id="work" data-js="tabs">
+      <div class="section-head"><div><p class="eyebrow">01 / Избранное</p><h2>Работы<span class="orange">.</span></h2></div><p class="section-note">Несколько историй о том,<br>как идея становится системой.</p></div>
+      <div class="tabs" aria-label="Категории проектов">
+        <button class="tab-button is-active" type="button" data-filter="all" aria-pressed="true">Все проекты</button>
+        <button class="tab-button" type="button" data-filter="identity" aria-pressed="false">Айдентика</button>
+        <button class="tab-button" type="button" data-filter="digital" aria-pressed="false">Digital</button>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-card--wide" data-category="identity">
+          <a class="project-image" href="#contact" aria-label="Обсудить проект Northline"><img src="images/desktop-2.png" alt="Визуальная кампания Northline"></a>
+          <div class="project-meta"><div><span class="project-number">01 / 2026</span><h3>Northline</h3><p>Айдентика · Навигация</p></div><a href="#contact" class="arrow-link" aria-label="Обсудить Northline">↗</a></div>
+        </article>
+        <article class="project-card" data-category="identity">
+          <a class="project-image" href="#contact" aria-label="Обсудить проект Objects"><img src="images/desktop-3.png" alt="Визуальная кампания Objects"></a>
+          <div class="project-meta"><div><span class="project-number">02 / OBJECTS — АРТ-ДИРЕКШН</span><h3>Objects</h3><p>Арт-дирекшн · Кампания</p></div><a href="#contact" class="arrow-link" aria-label="Обсудить Objects">↗</a></div>
+        </article>
+        <article class="project-card" data-category="digital">
+          <a class="project-image" href="#contact" aria-label="Обсудить проект Mono"><img src="images/desktop-4.png" alt="Визуальная кампания Mono"></a>
+          <div class="project-meta"><div><span class="project-number">03 / MONO — DIGITAL</span><h3>Mono</h3><p>Digital · Веб-дизайн</p></div><a href="#contact" class="arrow-link" aria-label="Обсудить Mono">↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="page-wrap about-layout">
+        <div class="about-title"><p class="eyebrow">02 / Кто мы</p><h2>Форма —<br>это только<br><em>начало.</em></h2></div>
+        <div class="about-content"><p class="about-lead">Мы соединяем стратегию, дизайн и технологии, чтобы создавать ясные и выразительные решения.</p><p class="about-text">Независимая студия. Точные идеи, смелая типографика и детали, которые работают на общее впечатление.</p></div>
+      </div>
+    </section>
+
+    <section class="process section page-wrap" id="process">
+      <div class="section-head"><div><p class="eyebrow">03 / Подход</p><h2>От мысли к<br><em>результату.</em></h2></div></div>
+      <ol class="process-list">
+        <li><span class="step-no">01</span><h3>Погружение</h3><p>Изучаем задачу, контекст и аудиторию.</p></li>
+        <li><span class="step-no">02</span><h3>Концепция</h3><p>Формируем идею и визуальное направление.</p></li>
+        <li><span class="step-no">03</span><h3>Система</h3><p>Собираем цельный язык проекта.</p></li>
+        <li><span class="step-no">04</span><h3>Запуск</h3><p>Передаём материалы и проверяем детали.</p></li>
+      </ol>
+    </section>
+
+    <section class="idea-strip page-wrap"><p class="eyebrow">04 / На связи</p><h2>Есть идея? <button class="discuss-trigger" type="button" data-modal-open>Давайте обсудим.</button></h2></section>
+
+    <section class="faq section page-wrap" id="faq" data-js="accordion">
+      <div class="section-head"><div><p class="eyebrow">04 / На связи</p><h2>Есть вопросы<span class="orange">?</span></h2></div></div>
+      <div class="faq-list">
+        <article class="faq-item is-open"><h3><button class="faq-question" type="button" aria-expanded="true">С какими проектами вы работаете?<span>−</span></button></h3><p class="faq-answer">Айдентика, цифровые продукты и визуальные коммуникации.</p></article>
+        <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false">Можно ли обратиться с небольшой задачей?<span>＋</span></button></h3><p class="faq-answer" hidden>Да, формат сотрудничества зависит от задачи и сроков.</p></article>
+        <article class="faq-item"><h3><button class="faq-question" type="button" aria-expanded="false">Как начинается работа?<span>＋</span></button></h3><p class="faq-answer" hidden>С короткого знакомства, обсуждения задачи и определения подходящего объёма работ.</p></article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="page-wrap contact-inner"><p class="eyebrow">05 / Следующий шаг</p><h2>Есть идея?<br><button class="discuss-trigger" type="button" data-modal-open>Давайте обсудим.</button></h2><div class="contact-bottom"><p>Расскажите, что хотите создать.<br>Мы будем рады познакомиться.</p><a class="contact-link" href="mailto:hello@forma.studio">hello@forma.studio</a></div></div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" data-js="modal" id="design-modal" aria-hidden="true">
+    <section class="modal-window" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" aria-label="Закрыть окно" data-modal-close>×</button>
+      <p class="eyebrow">НОВЫЙ ПРОЕКТ / FORMA</p>
+      <h2 id="modal-title">Создадим<br><em>что-то важное.</em></h2>
+      <p class="modal-intro">Оставьте контакты и пару слов о задаче — мы свяжемся с вами и обсудим создание дизайна.</p>
+      <form class="request-form" id="request-form">
+        <label>Как к вам обращаться?<input name="name" type="text" placeholder="Ваше имя" required></label>
+        <label>Контакт для связи<input name="contact" type="text" placeholder="Telegram, телефон или e-mail" required></label>
+        <label>Что нужно создать?<textarea name="project" rows="3" placeholder="Кратко расскажите о проекте"></textarea></label>
+        <button class="form-submit" type="submit">Отправить заявку <span>↗</span></button>
+        <p class="form-note" data-form-status>Нажимая «Отправить», вы соглашаетесь на обратную связь по заявке.</p>
+      </form>
+    </section>
+  </div>
+  <aside class="cookie-notice" id="cookie-notice" aria-label="Уведомление об использовании cookies" hidden>
+    <div><strong>Мы используем cookies</strong><p>Сайт сохраняет настройки, чтобы работать удобнее. Вы можете принять или отклонить необязательные cookies.</p></div>
+    <div class="cookie-actions"><button type="button" class="cookie-accept" data-cookie-choice="accepted">Принять</button><button type="button" class="cookie-decline" data-cookie-choice="declined">Отклонить</button></div>
+  </aside>
+
+  <footer class="footer page-wrap">
+    <button type="button" class="cookie-settings-link" data-cookie-open>Настройки cookies</button>
+    <a class="logo" href="#top">FORMA<span>®</span></a>
+    <p>Независимая студия визуальных идей</p>
+    <p>© 2026 FORMA STUDIO</p>
+    <p class="diagnostic">Диагностика: <strong data-js-status>проверяем подключение…</strong></p>
+  </footer>
+</body>
+</html>
