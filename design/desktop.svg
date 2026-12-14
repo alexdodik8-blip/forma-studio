@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 1440 4700">
+  <defs>
+    <style>
+      .cls-1 {
+        letter-spacing: 0em;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18, .cls-19, .cls-20, .cls-21, .cls-22, .cls-23, .cls-24, .cls-25, .cls-26, .cls-27, .cls-28, .cls-29, .cls-30, .cls-31, .cls-32, .cls-33, .cls-34, .cls-35, .cls-36, .cls-37, .cls-38, .cls-39 {
+        isolation: isolate;
+      }
+
+      .cls-1, .cls-4, .cls-7, .cls-17, .cls-40 {
+        font-family: Arial-Black, 'Arial Black';
+        font-weight: 800;
+      }
+
+      .cls-1, .cls-5, .cls-6, .cls-8, .cls-10, .cls-11, .cls-15, .cls-17, .cls-18, .cls-41, .cls-19, .cls-23, .cls-24, .cls-25, .cls-26, .cls-27, .cls-29, .cls-30, .cls-31, .cls-40, .cls-33, .cls-37, .cls-38 {
+        fill: #20201e;
+      }
+
+      .cls-1, .cls-31 {
+        font-size: 28px;
+      }
+
+      .cls-2 {
+        font-size: 92px;
+        letter-spacing: 0em;
+      }
+
+      .cls-2, .cls-5, .cls-10, .cls-11, .cls-12, .cls-15, .cls-16, .cls-18, .cls-19, .cls-22, .cls-24, .cls-25, .cls-27, .cls-29, .cls-31, .cls-33 {
+        font-weight: 700;
+      }
+
+      .cls-2, .cls-5, .cls-10, .cls-11, .cls-12, .cls-15, .cls-16, .cls-18, .cls-19, .cls-22, .cls-25, .cls-31 {
+        font-family: Arial-BoldMT, Arial;
+      }
+
+      .cls-2, .cls-21, .cls-42 {
+        fill: #f2f0e9;
+      }
+
+      .cls-43, .cls-6, .cls-13, .cls-20, .cls-21, .cls-28, .cls-34, .cls-35, .cls-37, .cls-38, .cls-39 {
+        font-family: ArialMT, Arial;
+      }
+
+      .cls-3, .cls-14, .cls-23, .cls-26 {
+        font-family: CourierNewPSMT, 'Courier New';
+      }
+
+      .cls-3, .cls-14, .cls-26 {
+        font-size: 11px;
+        letter-spacing: .2em;
+      }
+
+      .cls-3, .cls-35 {
+        fill: #b5b1a8;
+      }
+
+      .cls-4 {
+        font-size: 12px;
+        letter-spacing: -.2em;
+      }
+
+      .cls-4, .cls-7, .cls-12, .cls-16, .cls-44, .cls-22, .cls-28, .cls-36 {
+        fill: #f05a35;
+      }
+
+      .cls-5, .cls-33 {
+        font-size: 86px;
+        letter-spacing: 0em;
+      }
+
+      .cls-6 {
+        font-size: 22px;
+      }
+
+      .cls-7, .cls-17, .cls-40 {
+        font-size: 155px;
+      }
+
+      .cls-8, .cls-34, .cls-38 {
+        font-size: 14px;
+      }
+
+      .cls-9 {
+        fill: #e5b94b;
+        font-size: 100px;
+      }
+
+      .cls-9, .cls-24, .cls-27, .cls-29, .cls-30, .cls-33 {
+        font-style: italic;
+      }
+
+      .cls-9, .cls-30 {
+        font-family: Georgia-Italic, Georgia;
+      }
+
+      .cls-10, .cls-27 {
+        font-size: 74px;
+        letter-spacing: 0em;
+      }
+
+      .cls-11, .cls-37 {
+        font-size: 26px;
+      }
+
+      .cls-12, .cls-18, .cls-24 {
+        font-size: 142px;
+        letter-spacing: 0em;
+      }
+
+      .cls-13 {
+        font-size: 19.7px;
+      }
+
+      .cls-13, .cls-14, .cls-20, .cls-34, .cls-39 {
+        fill: #77766f;
+      }
+
+      .cls-45 {
+        fill: #d9b94d;
+      }
+
+      .cls-45, .cls-44, .cls-46, .cls-47, .cls-41, .cls-48, .cls-42, .cls-49, .cls-50 {
+        stroke-width: 0px;
+      }
+
+      .cls-51 {
+        font-family: MyriadPro-Regular, 'Myriad Pro';
+      }
+
+      .cls-15, .cls-16 {
+        font-size: 94px;
+        letter-spacing: 0em;
+      }
+
+      .cls-46 {
+        fill: #e7dfcd;
+      }
+
+      .cls-47 {
+        fill: #e4e1d8;
+      }
+
+      .cls-19, .cls-22 {
+        font-size: 76px;
+        letter-spacing: 0em;
+      }
+
+      .cls-20 {
+        font-size: 15px;
+      }
+
+      .cls-48 {
+        fill: #263c38;
+      }
+
+      .cls-21 {
+        font-size: 30px;
+      }
+
+      .cls-23 {
+        font-size: 13.5px;
+        letter-spacing: .2em;
+      }
+
+      .cls-24, .cls-27, .cls-29, .cls-33 {
+        font-family: Georgia-BoldItalic, Georgia;
+      }
+
+      .cls-25, .cls-29 {
+        font-size: 70px;
+      }
+
+      .cls-52 {
+        fill: #e9e6dd;
+      }
+
+      .cls-52, .cls-53 {
+        stroke: #c9c6bd;
+      }
+
+      .cls-28, .cls-36 {
+        font-size: 24px;
+      }
+
+      .cls-30 {
+        font-size: 50px;
+      }
+
+      .cls-35 {
+        font-size: 16px;
+      }
+
+      .cls-36 {
+        font-family: KozGoPr6N-Regular-83pv-RKSJ-H, 'Kozuka Gothic Pr6N';
+      }
+
+      .cls-53 {
+        fill: none;
+      }
+
+      .cls-49 {
+        fill: #eeeae0;
+      }
+
+      .cls-39 {
+        font-size: 18px;
+      }
+
+      .cls-50 {
+        fill: #d8d5cc;
+      }
+    </style>
+  </defs>
+  <rect class="cls-42" width="1440" height="4700"/>
+  <g class="cls-32">
+    <text class="cls-1" transform="translate(100 62)"><tspan x="0" y="0">FORMA</tspan></text>
+    <text class="cls-4" transform="translate(202 62)"><tspan x="0" y="0">®</tspan></text>
+  </g>
+  <g>
+    <text class="cls-38" transform="translate(760 60)"><tspan x="0" y="0">Проекты</tspan></text>
+    <text class="cls-38" transform="translate(870 60)"><tspan x="0" y="0">Студия</tspan></text>
+    <text class="cls-38" transform="translate(960 60)"><tspan x="0" y="0">Вопросы</tspan></text>
+    <text class="cls-8" transform="translate(1080 60)"><tspan class="cls-43" x="0" y="0">Связаться </tspan><tspan class="cls-51" x="71.5" y="0">↗</tspan></text>
+  </g>
+  <line class="cls-53" x1="100" y1="86" x2="1340" y2="86"/>
+  <text class="cls-26" transform="translate(100 125)"><tspan x="0" y="0">НЕЗАВИСИМАЯ ДИЗАЙН-СТУДИЯ</tspan></text>
+  <text class="cls-26" transform="translate(1142.2 125)"><tspan x="0" y="0">МОСКВА · РАБОТАЕМ ВЕЗДЕ</tspan></text>
+  <text class="cls-18" transform="translate(100 320)"><tspan x="0" y="0">Дизайн,</tspan></text>
+  <g class="cls-32">
+    <text class="cls-18" transform="translate(100 455)"><tspan x="0" y="0">который </tspan></text>
+    <text class="cls-24" transform="translate(637.6 455)"><tspan x="0" y="0">двигает</tspan></text>
+  </g>
+  <g class="cls-32">
+    <text class="cls-18" transform="translate(100 590)"><tspan x="0" y="0">вперёд</tspan></text>
+    <text class="cls-12" transform="translate(544.2 593.5)"><tspan x="0" y="0">.</tspan></text>
+  </g>
+  <rect class="cls-47" x="820" y="650" width="520" height="440"/>
+  <image width="490" height="414" transform="translate(700.2 548.9) scale(1.3)" xlink:href="desktop-1.png"/>
+  <text class="cls-23" transform="translate(1111 586.2)"><tspan x="0" y="0">FIG. 01 / FORM STUDY</tspan></text>
+  <text class="cls-39" transform="translate(100 750)"><tspan x="0" y="0">Создаём визуальные системы, цифровые продукты и впечатления,</tspan></text>
+  <text class="cls-39" transform="translate(100 780)"><tspan x="0" y="0">которые остаются с людьми.</tspan></text>
+  <text class="cls-26" transform="translate(100 1080)"><tspan x="0" y="0">СТРАТЕГИЯ · АЙДЕНТИКА · DIGITAL · АРТ-ДИРЕКШН ·</tspan></text>
+  <line class="cls-53" x1="100" y1="1110" x2="1340" y2="1110"/>
+  <text class="cls-26" transform="translate(100 1190)"><tspan x="0" y="0">01 / ИЗБРАННОЕ</tspan></text>
+  <g class="cls-32">
+    <text class="cls-15" transform="translate(100 1310)"><tspan x="0" y="0">Работы</tspan></text>
+    <text class="cls-16" transform="translate(405.2 1310)"><tspan x="0" y="0">.</tspan></text>
+  </g>
+  <g class="cls-32">
+    <text class="cls-13" transform="translate(1052.6 1287.8)"><tspan x="0" y="0">Несколько историй о том,</tspan></text>
+    <text class="cls-13" transform="translate(1052.6 1316.7)"><tspan x="0" y="0">как идея становится системой.</tspan></text>
+  </g>
+  <rect class="cls-50" x="100" y="1380" width="1240" height="470"/>
+  <image width="737" height="280" transform="translate(99.4 1378.7) scale(1.7)" xlink:href="desktop-2.png"/>
+  <text class="cls-26" transform="translate(155 1417.9)"><tspan x="0" y="0">NORTHLINE / IDENTITY SYSTEM</tspan></text>
+  <text class="cls-14" transform="translate(100 1895)"><tspan x="0" y="0">01 / 2026</tspan></text>
+  <text class="cls-31" transform="translate(100 1940)"><tspan x="0" y="0">Northline</tspan></text>
+  <text class="cls-34" transform="translate(100 1970)"><tspan x="0" y="0">Айдентика · Навигация</tspan></text>
+  <rect class="cls-48" x="100" y="2040" width="600" height="450"/>
+  <circle class="cls-45" cx="390" cy="2265" r="145"/>
+  <path class="cls-44" d="M230,2158.7h0c33.3-13.4,71.2,2.6,84.6,35.9l41.2,102c13.4,33.3-2.6,71.2-35.9,84.6h0c-33.3,13.4-71.2-2.6-84.6-35.9l-41.2-102c-13.4-33.3,2.6-71.2,35.9-84.6Z"/>
+  <path class="cls-49" d="M400,2110l230,300h-230v-300Z"/>
+  <rect class="cls-52" x="740" y="2040" width="600" height="450"/>
+  <g>
+    <text class="cls-17" transform="translate(790 2190)"><tspan x="0" y="0">M</tspan></text>
+    <text class="cls-7" transform="translate(936.3 2190)"><tspan x="0" y="0">O</tspan></text>
+    <text class="cls-40" transform="translate(1065.4 2190)"><tspan x="0" y="0">N</tspan></text>
+  </g>
+  <text class="cls-30" transform="translate(790 2290)"><tspan x="0" y="0">Less, but better.</tspan></text>
+  <text class="cls-14" transform="translate(100 2530)"><tspan x="0" y="0">02 / OBJECTS — АРТ-ДИРЕКШН</tspan></text>
+  <text class="cls-14" transform="translate(740 2530)"><tspan x="0" y="0">03 / MONO — DIGITAL</tspan></text>
+  <rect class="cls-41" y="2610" width="1440" height="590"/>
+  <text class="cls-3" transform="translate(100 2690)"><tspan x="0" y="0">02 / КТО МЫ</tspan></text>
+  <text class="cls-2" transform="translate(100 2840)"><tspan x="0" y="0">Форма —</tspan></text>
+  <text class="cls-2" transform="translate(100 2930)"><tspan x="0" y="0">это только</tspan></text>
+  <text class="cls-9" transform="translate(100 3020)"><tspan x="0" y="0">начало.</tspan></text>
+  <text class="cls-21" transform="translate(760 2800)"><tspan x="0" y="0">Мы соединяем стратегию, дизайн</tspan></text>
+  <text class="cls-21" transform="translate(760 2840)"><tspan x="0" y="0">и технологии, чтобы создавать</tspan></text>
+  <text class="cls-21" transform="translate(760 2880)"><tspan x="0" y="0">ясные и выразительные решения.</tspan></text>
+  <text class="cls-35" transform="translate(760 3000)"><tspan x="0" y="0">Независимая студия. Точные идеи, смелая типографика</tspan></text>
+  <text class="cls-35" transform="translate(760 3025)"><tspan x="0" y="0">и детали, которые работают на общее впечатление.</tspan></text>
+  <text class="cls-26" transform="translate(100 3320)"><tspan x="0" y="0">03 / ПОДХОД</tspan></text>
+  <g class="cls-32">
+    <text class="cls-5" transform="translate(100 3440)"><tspan x="0" y="0">От мысли к </tspan></text>
+    <text class="cls-33" transform="translate(539.1 3440)"><tspan x="0" y="0">результату.</tspan></text>
+  </g>
+  <line class="cls-53" x1="100" y1="3500" x2="1340" y2="3500"/>
+  <g>
+    <text class="cls-37" transform="translate(110 3560)"><tspan x="0" y="0">01</tspan></text>
+    <text class="cls-11" transform="translate(240 3560)"><tspan x="0" y="0">Погружение</tspan></text>
+    <text class="cls-20" transform="translate(650 3560)"><tspan x="0" y="0">Изучаем задачу, контекст и аудиторию.</tspan></text>
+    <text class="cls-37" transform="translate(110 3635)"><tspan x="0" y="0">02</tspan></text>
+    <text class="cls-11" transform="translate(240 3635)"><tspan x="0" y="0">Концепция</tspan></text>
+    <text class="cls-20" transform="translate(650 3635)"><tspan x="0" y="0">Формируем идею и визуальное направление.</tspan></text>
+    <text class="cls-37" transform="translate(110 3710)"><tspan x="0" y="0">03</tspan></text>
+    <text class="cls-11" transform="translate(240 3710)"><tspan x="0" y="0">Система</tspan></text>
+    <text class="cls-20" transform="translate(650 3710)"><tspan x="0" y="0">Собираем цельный язык проекта.</tspan></text>
+  </g>
+  <line class="cls-53" x1="100" y1="3760" x2="1340" y2="3760"/>
+  <text class="cls-26" transform="translate(100 3860)"><tspan x="0" y="0">04 / НА СВЯЗИ</tspan></text>
+  <g class="cls-32">
+    <text class="cls-25" transform="translate(100 3960)"><tspan x="0" y="0">Есть идея? </tspan></text>
+    <text class="cls-29" transform="translate(511.8 3960)"><tspan x="0" y="0">Давайте обсудим.</tspan></text>
+  </g>
+  <text class="cls-26" transform="translate(100 4070)"><tspan x="0" y="0">04 / НА СВЯЗИ</tspan></text>
+  <g class="cls-32">
+    <text class="cls-19" transform="translate(100 4170)"><tspan x="0" y="0">Есть вопросы</tspan></text>
+    <text class="cls-22" transform="translate(551.1 4170)"><tspan x="0" y="0">?</tspan></text>
+  </g>
+  <line class="cls-53" x1="100" y1="4230" x2="1340" y2="4230"/>
+  <text class="cls-6" transform="translate(110 4290)"><tspan x="0" y="0">С какими проектами вы работаете?</tspan></text>
+  <text class="cls-28" transform="translate(1320 4290)"><tspan x="0" y="0">−</tspan></text>
+  <text class="cls-20" transform="translate(110 4325)"><tspan x="0" y="0">Айдентика, цифровые продукты и визуальные коммуникации.</tspan></text>
+  <line class="cls-53" x1="100" y1="4360" x2="1340" y2="4360"/>
+  <text class="cls-6" transform="translate(110 4420)"><tspan x="0" y="0">Можно ли обратиться с небольшой задачей?</tspan></text>
+  <text class="cls-36" transform="translate(1320 4420)"><tspan x="0" y="0">＋</tspan></text>
+  <line class="cls-53" x1="100" y1="4460" x2="1340" y2="4460"/>
+  <rect class="cls-46" y="4520" width="1440" height="180"/>
+  <text class="cls-26" transform="translate(100 4570)"><tspan x="0" y="0">05 / СЛЕДУЮЩИЙ ШАГ</tspan></text>
+  <g class="cls-32">
+    <text class="cls-10" transform="translate(100 4660)"><tspan x="0" y="0">Есть идея? </tspan></text>
+    <text class="cls-27" transform="translate(458.4 4660)"><tspan x="0" y="0">Давайте обсудим.</tspan></text>
+  </g>
+  <image width="736" height="553" transform="translate(739.6 2039.7) scale(.8)" xlink:href="desktop-3.png"/>
+  <image width="737" height="553" transform="translate(98.8 2039.7) scale(.8)" xlink:href="desktop-4.png"/>
+</svg>
